@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Image Classifier Studio</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="workspace" aria-label="Image classifier workspace">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Clothing photo checker</p>
+            <h1>Find the clothing type</h1>
+          </div>
+          <div class="status-pill" id="healthStatus">Getting ready</div>
+        </header>
+
+        <div class="grid">
+          <section class="panel uploader-panel">
+            <div class="panel-heading">
+              <h2>Your photo</h2>
+              <button class="icon-button" id="clearButton" type="button" title="Reset upload" aria-label="Reset upload">
+                <span aria-hidden="true">x</span>
+              </button>
+            </div>
+
+            <label class="drop-zone" id="dropZone">
+              <input id="fileInput" type="file" accept="image/png,image/jpeg,image/webp" />
+              <span class="upload-icon" aria-hidden="true">+</span>
+              <span class="drop-title">Drop or choose a clothing photo</span>
+              <span class="drop-subtitle">Works with PNG, JPG, or WEBP</span>
+            </label>
+
+            <div class="preview-wrap" id="previewWrap" hidden>
+              <img id="previewImage" alt="Uploaded preview" />
+            </div>
+
+            <div class="actions">
+              <button id="predictButton" class="primary-button" type="button" disabled>Identify item</button>
+              <button id="sampleButton" class="secondary-button" type="button">Use sample</button>
+            </div>
+          </section>
+
+          <section class="panel results-panel">
+            <div class="panel-heading">
+              <h2>Best match</h2>
+            </div>
+
+            <div class="hero-result" id="heroResult">
+              <p class="muted">Upload a photo and this tool will identify the closest clothing category.</p>
+            </div>
+
+            <div class="bars" id="predictionBars"></div>
+          </section>
+        </div>
+
+        <section class="lower-grid">
+          <section class="panel">
+            <div class="panel-heading">
+              <h2>Supported items</h2>
+            </div>
+            <p class="body-copy">This tool recognizes common clothing and accessory categories.</p>
+            <div class="class-list" id="classList"></div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-heading">
+              <h2>Recent checks</h2>
+              <button class="text-button" id="refreshHistory" type="button">Refresh</button>
+            </div>
+            <div class="history-list" id="historyList">
+              <p class="muted">No predictions yet.</p>
+            </div>
+          </section>
+        </section>
+      </section>
+    </main>
+
+    <script src="/static/app.js" type="module"></script>
+  </body>
+</html>

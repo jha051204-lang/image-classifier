@@ -1,0 +1,49 @@
+{
+  "model_type": "realworld_mobilenetv2",
+  "model_path": "C:\\Users\\sumit\\OneDrive\\Documents\\projects\\image-classifier\\models\\fashion_realworld.keras",
+  "dataset": "Kaggle Fashion Product Images Small mapped to Fashion-MNIST-compatible labels",
+  "data_dir": "C:\\Users\\sumit\\OneDrive\\Documents\\projects\\image-classifier\\data\\prepared",
+  "class_names": [
+    "T-shirt/top",
+    "Trouser",
+    "Pullover",
+    "Dress",
+    "Coat",
+    "Sandal",
+    "Shirt",
+    "Sneaker",
+    "Bag",
+    "Ankle boot"
+  ],
+  "input_size": [
+    224,
+    224
+  ],
+  "input_channels": 3,
+  "color_mode": "RGB",
+  "preprocessing": "mobilenetv2",
+  "history": {
+    "accuracy": [
+      0.7588987946510315
+    ],
+    "loss": [
+      0.9537245631217957
+    ],
+    "top_3_accuracy": [
+      0.9425287246704102
+    ],
+    "val_accuracy": [
+      0.9247032403945923
+    ],
+    "val_loss": [
+      0.23730957508087158
+    ],
+    "val_top_3_accuracy": [
+      0.9944362044334412
+    ],
+    "learning_rate": [
+      0.0010000000474974513
+    ]
+  },
+  "fine_tune_history": {}
+}
